@@ -10,3 +10,6 @@
 
 ## 2025-04-23 — Update README with gateway details
 - Topic: Advanced system design and distributed systems
+
+## 2025-04-24 — Add notes on gateway
+- Topic: Advanced system design and distributed systems
